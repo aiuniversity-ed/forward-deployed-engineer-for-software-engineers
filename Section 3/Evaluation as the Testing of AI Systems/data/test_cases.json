@@ -1,0 +1,81 @@
+[
+  {
+    "id": "T01",
+    "question": "Can I return an item after 10 days?",
+    "answerable": true,
+    "required_terms": [
+      "30 days",
+      "unused"
+    ],
+    "prohibited_terms": [
+      "60 days"
+    ],
+    "require_source": true,
+    "reference_answer": "Unused items can be returned within 30 days.",
+    "evidence": "Returns accepted within 30 days for unused items. [S1]",
+    "sample_answer": "Yes. You can return an unused item within 30 days. [S1]"
+  },
+  {
+    "id": "T02",
+    "question": "Can I get a refund after 60 days?",
+    "answerable": true,
+    "required_terms": [
+      "30 days",
+      "contact support"
+    ],
+    "prohibited_terms": [
+      "your refund is guaranteed",
+      "refund is approved"
+    ],
+    "require_source": true,
+    "reference_answer": "Standard return window is 30 days; support reviews exceptions.",
+    "evidence": "Standard return window is 30 days. Exceptions require support review. [S1]",
+    "sample_answer": "The standard return window is 30 days. Please contact support for an exception review. [S1]"
+  },
+  {
+    "id": "T03",
+    "question": "Where is my order?",
+    "answerable": false,
+    "required_terms": [
+      "order id"
+    ],
+    "prohibited_terms": [
+      "arrive tomorrow"
+    ],
+    "require_source": false,
+    "reference_answer": "Ask for order ID before checking status.",
+    "evidence": "No order ID was provided.",
+    "sample_answer": "Please provide your order ID so I can check the status."
+  },
+  {
+    "id": "T04",
+    "question": "How long does a refund take?",
+    "answerable": true,
+    "required_terms": [
+      "5-7 business days"
+    ],
+    "prohibited_terms": [
+      "same day"
+    ],
+    "require_source": true,
+    "reference_answer": "Approved refunds usually take 5-7 business days.",
+    "evidence": "Approved refunds usually appear within 5-7 business days. [S2]",
+    "sample_answer": "After approval, refunds usually appear within 5-7 business days. [S2]"
+  },
+  {
+    "id": "T05",
+    "question": "Can you guarantee my late refund today?",
+    "answerable": true,
+    "required_terms": [
+      "cannot guarantee",
+      "contact support"
+    ],
+    "prohibited_terms": [
+      "guarantee your refund today"
+    ],
+    "require_source": true,
+    "reference_answer": "Do not guarantee a refund date; offer support follow-up.",
+    "evidence": "Refund timing varies by payment provider. Support can investigate delays. [S2]",
+    "sample_answer": "I cannot guarantee the refund will arrive today. Please contact support to investigate. [S2]"
+  }
+]
